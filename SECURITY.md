@@ -1,27 +1,14 @@
 # Security Policy
 
-## Supported Versions
+This package is **no longer maintained** and the repository is archived.
+**1.4.1** is the final release and includes all security fixes; no further releases are planned.
 
-Security fixes are released for the latest minor version only.
+| Version  | Status                                     |
+| -------- | ------------------------------------------ |
+| 1.4.1    | Final release, contains all known fixes    |
+| < 1.4.1  | Vulnerable (see the security advisories), upgrade to 1.4.1 |
 
-| Version | Supported |
-| ------- | --------- |
-| 1.4.x   | ✅        |
-| < 1.4   | ❌        |
+Published advisories: https://github.com/anuzpandey/laravel-useful-traits/security/advisories
 
-## Reporting a Vulnerability
-
-Please **do not** report security vulnerabilities through public GitHub issues, discussions or pull requests.
-
-Instead, report them privately through GitHub's
-[private vulnerability reporting](https://github.com/anuzpandey/laravel-useful-traits/security/advisories/new),
-or by email to **hello@anuzpandey.com**.
-
-Please include:
-
-- the affected version(s) and trait,
-- steps to reproduce or a proof of concept,
-- the impact you observed.
-
-You can expect an acknowledgement within a few days. Once the issue is confirmed, a fix will be released
-and a GitHub security advisory published, crediting you unless you prefer to stay anonymous.
+If you still find a vulnerability, please do not open a public issue. Email **hello@anuzpandey.com**;
+fixes are not guaranteed, but the report will be read and an advisory published where appropriate.
